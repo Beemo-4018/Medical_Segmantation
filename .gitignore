@@ -1,0 +1,21 @@
+# data & outputs
+data/
+datasets/
+outputs/
+checkpoints/
+wandb/
+
+# model weights
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# os
+.DS_Store
